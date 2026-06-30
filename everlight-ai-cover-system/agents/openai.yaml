@@ -1,0 +1,10 @@
+interface:
+  display_name: "Everlight AI Cover System"
+  short_description: "生成克制外刊式小红书头图协议"
+  icon_small: "./assets/everlight-ai-cover.svg"
+  icon_large: "./assets/everlight-ai-cover.svg"
+  brand_color: "#8EA3AA"
+  default_prompt: "Use $everlight-ai-cover-system to turn this insight into an Everlight AI editorial Xiaohongshu cover."
+
+policy:
+  allow_implicit_invocation: true
