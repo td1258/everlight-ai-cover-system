@@ -5,7 +5,7 @@ Everlight AI Cover System is a Codex skill for generating restrained editorial X
 It turns reflective topics such as growth, psychology, self-awareness, social observation, and reading-room notes into a reusable cover protocol:
 
 - upper newspaper-style typography
-- lower emotional hand-drawn illustration
+- lower emotional smooth digital illustration
 - Chinese insight headline
 - English editorial title
 - Everlight AI masthead

@@ -6,8 +6,8 @@
 - Recommended size: `1080x1440`.
 - Upper zone: `58%-65%` editorial typography.
 - Lower zone: `35%-42%` illustration.
-- Background: warm off-white paper, not pure white.
-- Main color system: black, off-white, blue-gray, one muted accent from the illustration.
+- Background: smooth warm off-white, not pure white and not aged paper.
+- Main color system: black, off-white, blue-gray, one restrained accent from the illustration.
 
 ## Upper Editorial Zone
 
@@ -38,8 +38,34 @@ Use small blue-gray horizontal ticks between labels. Keep side labels compact an
 - Illustration must be scene-based, not decorative.
 - Prefer one human figure or a small human-centered scene.
 - Match the psychological state of the title.
-- Use muted hand-drawn or editorial illustration texture.
+- Use smooth digital editorial illustration with clean flat color, crisp edges, and soft controlled lighting.
+- Avoid pencil lines, sketch shading, watercolor wash, faded paper grain, sepia aging, and visible paper fibers.
 - Keep the scene calm, restrained, and easy to read.
+
+## Illustration Finish
+
+Default finish: `smooth digital editorial`.
+
+Use these cues:
+
+- Smooth vector-like surfaces.
+- Clean linework or minimal linework.
+- Solid flat color blocks.
+- Controlled soft shadows.
+- Crisp foreground/background separation.
+- Modern editorial illustration, not vintage notebook drawing.
+
+Do not use these cues unless the user explicitly asks:
+
+- Pencil
+- Charcoal
+- Watercolor
+- Gouache wash
+- Colored pencil
+- Handmade paper
+- Vintage paper
+- Faded ink
+- Grainy sketch texture
 
 ## Thumbnail Readability
 

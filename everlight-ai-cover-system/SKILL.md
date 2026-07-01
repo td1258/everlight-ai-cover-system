@@ -1,6 +1,6 @@
 ---
 name: everlight-ai-cover-system
-description: Generate Everlight AI editorial Xiaohongshu covers and prompts with restrained newspaper-style hierarchy, Chinese insight headlines, side categories, and emotionally matched hand-drawn illustration scenes. Use when creating 外刊式头图, 小红书头图, Everlight AI covers, slow editorial cover prompts, reflective growth covers, psychological observation covers, social observation covers, or cover diagnostics for this visual system.
+description: Generate Everlight AI editorial Xiaohongshu covers and prompts with restrained newspaper-style hierarchy, Chinese insight headlines, side categories, and emotionally matched smooth digital illustration scenes. Use when creating 外刊式头图, 小红书头图, Everlight AI covers, slow editorial cover prompts, reflective growth covers, psychological observation covers, social observation covers, or cover diagnostics for this visual system.
 ---
 
 # Everlight AI Cover System
@@ -86,5 +86,5 @@ Read only the reference file needed for the current task:
 - Do not use the original example account's branding, watermark, handle, or exact layout identity.
 - Do not skip structure judgment when the task involves visual, color, prompt, infographic, or cover work.
 - Do not turn reflective topics into motivational slogans.
-- Do not use cheap glow, cyber-blue excess, noisy gradients, over-cute cartoon styling, QR codes, fake logos, or watermarks.
+- Do not use pencil texture, watercolor wash, faded paper grain, sketch shading, aged paper effects, cheap glow, cyber-blue excess, noisy gradients, over-cute cartoon styling, QR codes, fake logos, or watermarks.
 - Keep the output maintainable: name the changed files, reason, impact, validation, and rollback path when modifying this skill.

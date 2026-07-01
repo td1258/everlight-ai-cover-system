@@ -1,5 +1,27 @@
 # CHANGELOG
 
+## 2026-07-01
+
+### Changed
+
+- Updated the default illustration finish from hand-drawn paper texture to smooth digital editorial illustration.
+- Added explicit bans for pencil texture, sketch shading, watercolor wash, faded ink, aged paper grain, visible paper fibers, and vintage notebook effects.
+- Updated prompt rules to prefer clean flat color, crisp edges, polished surfaces, and controlled soft shadows.
+
+### Reason
+
+- Generated covers were drifting into a faded pencil/paper texture style, while the desired direction is smoother, cleaner, and more polished.
+
+### Impact
+
+- Future image prompts should produce less pencil-like fading and more smooth editorial illustration.
+- Existing layout, brand name, side categories, and copywriting rules remain unchanged.
+
+### Validation
+
+- Skill validation passed.
+- Forward image-generation test produced a smoother digital illustration with cleaner edges and less pencil/paper fading.
+
 ## 2026-06-30
 
 ### Added
